@@ -1,0 +1,592 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|solutionrelative:cci.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B2A2137-A942-466B-905F-C8D1B69018D2}|..\\CCI.API\\CCI.API.csproj|c:\\users\\administrator\\documents\\getahun\\cci.api\\cci.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B2A2137-A942-466B-905F-C8D1B69018D2}|..\\CCI.API\\CCI.API.csproj|c:\\users\\administrator\\documents\\getahun\\cci.api\\cci.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\interfaces\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\interfaces\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B2A2137-A942-466B-905F-C8D1B69018D2}|..\\CCI.API\\CCI.API.csproj|c:\\users\\administrator\\documents\\getahun\\cci.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.infrastructure\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|solutionrelative:cci.infrastructure\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\dtos\\role\\createrolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\dtos\\role\\createrolerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\services\\privilegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\services\\privilegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.infrastructure\\repositories\\privilegerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|solutionrelative:cci.infrastructure\\repositories\\privilegerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.infrastructure\\cci.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|solutionrelative:cci.infrastructure\\cci.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\interfaces\\iprivilegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\interfaces\\iprivilegeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\interfaces\\iprivilegerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\interfaces\\iprivilegerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\dtos\\privilege\\createprivilegerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\dtos\\privilege\\createprivilegerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|solutionrelative:cci.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.domain\\cci.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|solutionrelative:cci.domain\\cci.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|solutionrelative:cci.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.infrastructure\\data\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7FAC143-B4E1-4BF0-A35D-888ADF8DC15E}|CCI.Infrastructure\\CCI.Infrastructure.csproj|solutionrelative:cci.infrastructure\\data\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B2A2137-A942-466B-905F-C8D1B69018D2}|..\\CCI.API\\CCI.API.csproj|c:\\users\\administrator\\documents\\getahun\\cci.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B2A2137-A942-466B-905F-C8D1B69018D2}|..\\CCI.API\\CCI.API.csproj|c:\\users\\administrator\\documents\\getahun\\cci.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\interfaces\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.application\\cci.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9B7970F0-83CF-4842-8C1A-620521ECF82F}|CCI.Application\\CCI.Application.csproj|solutionrelative:cci.application\\cci.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.domain\\entities\\roleprivilege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|solutionrelative:cci.domain\\entities\\roleprivilege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|solutionrelative:cci.domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.domain\\entities\\privilege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|solutionrelative:cci.domain\\entities\\privilege.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|solutionrelative:cci.domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|solutionrelative:cci.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|c:\\users\\administrator\\documents\\getahun\\cci.usermanagement\\cci.domain\\enums\\recordstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDF254B-3EEB-40A2-809F-8C709DBCD43E}|CCI.Domain\\CCI.Domain.csproj|solutionrelative:cci.domain\\enums\\recordstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CCI.API",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\CCI.API.csproj",
+              "RelativeDocumentMoniker": "..\\CCI.API\\CCI.API.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\CCI.API.csproj",
+              "RelativeToolTip": "..\\CCI.API\\CCI.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T12:22:25.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CCI.API",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\CCI.API.csproj",
+              "RelativeDocumentMoniker": "..\\CCI.API\\CCI.API.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\CCI.API.csproj*",
+              "RelativeToolTip": "..\\CCI.API\\CCI.API.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T10:46:02.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "CCI.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "CCI.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:51:56.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\Program.cs",
+              "RelativeDocumentMoniker": "..\\CCI.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\Program.cs",
+              "RelativeToolTip": "..\\CCI.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:53:06.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IRoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IRoleRepository.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\Interfaces\\IRoleRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IRoleRepository.cs",
+              "RelativeToolTip": "CCI.Application\\Interfaces\\IRoleRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:48:12.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CCI.Domain",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\CCI.Domain.csproj",
+              "RelativeDocumentMoniker": "CCI.Domain\\CCI.Domain.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\CCI.Domain.csproj",
+              "RelativeToolTip": "CCI.Domain\\CCI.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T11:13:29.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\Services\\RoleService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Services\\RoleService.cs",
+              "RelativeToolTip": "CCI.Application\\Services\\RoleService.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAowHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:10:43.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateRoleRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Role\\CreateRoleRequest.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\DTOs\\Role\\CreateRoleRequest.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Role\\CreateRoleRequest.cs",
+              "RelativeToolTip": "CCI.Application\\DTOs\\Role\\CreateRoleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:09:26.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Repositories\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "CCI.Infrastructure\\Repositories\\RoleRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Repositories\\RoleRepository.cs",
+              "RelativeToolTip": "CCI.Infrastructure\\Repositories\\RoleRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:20:49.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "CCI.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAowNAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:09:57.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PrivilegeService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Services\\PrivilegeService.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\Services\\PrivilegeService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Services\\PrivilegeService.cs",
+              "RelativeToolTip": "CCI.Application\\Services\\PrivilegeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:11:23.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PrivilegeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Repositories\\PrivilegeRepository.cs",
+              "RelativeDocumentMoniker": "CCI.Infrastructure\\Repositories\\PrivilegeRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Repositories\\PrivilegeRepository.cs",
+              "RelativeToolTip": "CCI.Infrastructure\\Repositories\\PrivilegeRepository.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:20:04.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPrivilegeService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IPrivilegeService.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\Interfaces\\IPrivilegeService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IPrivilegeService.cs",
+              "RelativeToolTip": "CCI.Application\\Interfaces\\IPrivilegeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:18:36.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CCI.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\CCI.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "CCI.Infrastructure\\CCI.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\CCI.Infrastructure.csproj",
+              "RelativeToolTip": "CCI.Infrastructure\\CCI.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T10:35:05.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IPrivilegeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IPrivilegeRepository.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\Interfaces\\IPrivilegeRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IPrivilegeRepository.cs",
+              "RelativeToolTip": "CCI.Application\\Interfaces\\IPrivilegeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:18:06.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "CCI.Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "CCI.Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T08:51:09.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Data\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "CCI.Infrastructure\\Data\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Data\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "CCI.Infrastructure\\Data\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:44:00.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CCI.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CCI.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:42:47.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreatePrivilegeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Privilege\\CreatePrivilegeRequest.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\DTOs\\Privilege\\CreatePrivilegeRequest.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Privilege\\CreatePrivilegeRequest.cs",
+              "RelativeToolTip": "CCI.Application\\DTOs\\Privilege\\CreatePrivilegeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:10:00.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "..\\CCI.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\appsettings.Development.json",
+              "RelativeToolTip": "..\\CCI.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-26T10:56:13.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\CCI.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.API\\appsettings.json",
+              "RelativeToolTip": "..\\CCI.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-26T10:57:16.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "CCI.Application\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:34:35.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IRoleService.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\Interfaces\\IRoleService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IRoleService.cs",
+              "RelativeToolTip": "CCI.Application\\Interfaces\\IRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:11:08.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "CCI.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:10:28.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeToolTip": "CCI.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:06:47.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeToolTip": "CCI.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:05:58.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "CCI.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "CCI.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:05:29.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CCI.Application",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\CCI.Application.csproj",
+              "RelativeDocumentMoniker": "CCI.Application\\CCI.Application.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Application\\CCI.Application.csproj",
+              "RelativeToolTip": "CCI.Application\\CCI.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-26T09:45:13.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RolePrivilege.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\RolePrivilege.cs",
+              "RelativeDocumentMoniker": "CCI.Domain\\Entities\\RolePrivilege.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\RolePrivilege.cs",
+              "RelativeToolTip": "CCI.Domain\\Entities\\RolePrivilege.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T09:52:45.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\UserRole.cs",
+              "RelativeDocumentMoniker": "CCI.Domain\\Entities\\UserRole.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\UserRole.cs",
+              "RelativeToolTip": "CCI.Domain\\Entities\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T09:51:50.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Privilege.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\Privilege.cs",
+              "RelativeDocumentMoniker": "CCI.Domain\\Entities\\Privilege.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\Privilege.cs",
+              "RelativeToolTip": "CCI.Domain\\Entities\\Privilege.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T09:50:00.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "CCI.Domain\\Entities\\Role.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\Role.cs",
+              "RelativeToolTip": "CCI.Domain\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T09:48:59.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "CCI.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "CCI.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T09:47:41.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RecordStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Enums\\RecordStatus.cs",
+              "RelativeDocumentMoniker": "CCI.Domain\\Enums\\RecordStatus.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\getahun\\CCI.UserManagement\\CCI.Domain\\Enums\\RecordStatus.cs",
+              "RelativeToolTip": "CCI.Domain\\Enums\\RecordStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T08:54:05.339Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
